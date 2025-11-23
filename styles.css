@@ -1,0 +1,111 @@
+body {
+  font-family: 'Lato', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: lavender;
+  line-height: 1.5;
+}
+
+.wrapper {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* 헤더 */
+header {
+  background-color: mediumpurple;
+  padding: 2.5rem 0 1.75rem;
+}
+
+header h1 {
+  font-family: 'Playwrite US Trad Guides', 'Times New Roman', serif;
+  font-size: 2.2rem;
+  margin: 0 0 0.5rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* 메인 영역 */
+main {
+  padding: 2rem 0 3rem;
+}
+
+/* 비디오 섹션 카드 */
+.video-section {
+  background-color: var(--card-bg);
+  border-radius: 0.75rem;
+  padding: 1.5rem 1.5rem 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--accent-soft);
+}
+
+.video-section h2 {
+  font-family: 'Playwrite US Trad Guides', 'Times New Roman', serif;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+}
+
+/* 본문 텍스트: 왼쪽 정렬, 가독성 */
+.description {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+/* 반응형 iframe 컨테이너 (16:9 비율) */
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* 16:9 */
+  margin-bottom: 0.75rem;
+}
+
+.video-container iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* 과제에서 제시한 규칙 충족용 */
+iframe {
+  max-width: 100%;
+}
+
+/* 작은 크레딧 텍스트 */
+.video-credit {
+  font-size: 0.875rem;
+  color: #555555;
+  margin: 0;
+}
+
+/* 푸터 */
+footer {
+  background-color: #111111;
+  color: #f5f5f5;
+  padding: 1.5rem 0 2rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+footer a {
+  color: #ffb3d0;
+  text-decoration: underline;
+}
+
+/* 조금 넓은 화면에서 타이포 약간 키우기 */
+@media (min-width: 768px) {
+  header h1 {
+    font-size: 2.6rem;
+  }
+}
